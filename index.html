@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en" data-mode="engineer">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shreyas Swain — Engineer ⇄ Strategist</title>
+<meta name="description" content="Portfolio of Shreyas Swain — Computer Science engineer turned MBA candidate at XIM University, Bhubaneswar, building toward consulting, operations & product management.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%230A1622'/%3E%3Ctext x='32' y='41' font-family='monospace' font-weight='700' font-size='24' fill='%234FD9A6' text-anchor='middle'%3ESS%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,500;1,9..144,600&family=Space+Mono:wght@400;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-mode="engineer">
+
+<!-- mode transition flash overlay -->
+<div class="mode-flash" id="modeFlash" aria-hidden="true"></div>
+
+<!-- ambient blueprint / grid backdrop -->
+<div class="backdrop-grid" aria-hidden="true"></div>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header" id="top">
+  <div class="nav-inner">
+    <a href="#top" class="brand" aria-label="Shreyas Swain — back to top">
+      <span class="brand-mark" aria-hidden="true">SS</span>
+      <span class="brand-name">Shreyas&nbsp;Swain</span>
+    </a>
+
+    <nav class="primary-nav" id="primaryNav" aria-label="Primary">
+      <ul>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#journey" class="nav-link">Background</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#interests" class="nav-link">Interests</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="nav-controls">
+      <button class="mode-toggle" id="modeToggle" type="button" role="switch" aria-checked="false" aria-label="Switch the site between Engineer mode and Strategist mode">
+        <span class="mode-toggle-label mode-toggle-label--eng">Engineer</span>
+        <span class="mode-toggle-track" aria-hidden="true"><span class="mode-toggle-thumb"></span></span>
+        <span class="mode-toggle-label mode-toggle-label--strat">Strategist</span>
+      </button>
+
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="primaryNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="hero">
+    <div class="hero-inner">
+      <p class="eyebrow swap-text" data-engineer="$ whoami" data-strategist="Portfolio — XIM Bhubaneswar">$ whoami</p>
+      <h1 class="hero-name">Shreyas Swain</h1>
+      <p class="hero-typed" aria-live="polite">I <span class="typed-word" id="typedWord">build products.</span><span class="typed-cursor" aria-hidden="true"></span></p>
+      <p class="hero-lede">Computer Science engineer turned MBA candidate — currently reading Business Management at XIM University, Bhubaneswar, with my sights set on consulting, operations &amp; product management.</p>
+
+      <div class="status-pill">
+        <span class="status-dot" aria-hidden="true"></span>
+        Currently: MBA Candidate · XIM University, Bhubaneswar
+      </div>
+
+      <div class="hero-ctas">
+        <a href="#projects" class="btn btn-primary swap-text" data-engineer="$ cd ./projects" data-strategist="View My Work">$ cd ./projects</a>
+        <a href="#contact" class="btn btn-ghost swap-text" data-engineer="ping --email" data-strategist="Get in Touch">ping --email</a>
+      </div>
+
+      <p class="hero-hint">↳ try the switch up top — same person, two modes</p>
+    </div>
+
+    <button class="scroll-cue" id="scrollCue" aria-label="Scroll to the About section">
+      <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16M5 13l7 7 7-7"/></svg>
+    </button>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="section about" id="about">
+    <div class="section-inner about-grid">
+
+      <div class="about-visual reveal" aria-hidden="true">
+        <svg class="duality-mark" viewBox="0 0 280 280" fill="none">
+          <line x1="140" y1="18" x2="140" y2="262" stroke="var(--rule)" stroke-width="1.5" stroke-dasharray="4 6"/>
+          <!-- engineer side: circuit nodes -->
+          <g stroke="var(--accent)" stroke-width="2.5">
+            <rect x="38" y="184" width="30" height="30" rx="3"/>
+            <rect x="92" y="138" width="30" height="30" rx="3"/>
+            <rect x="38" y="92" width="30" height="30" rx="3"/>
+            <path d="M68 199 H92 V153" />
+            <path d="M107 138 V107 H68" />
+            <circle cx="53" cy="199" r="3" fill="var(--accent)"/>
+            <circle cx="107" cy="153" r="3" fill="var(--accent)"/>
+            <circle cx="53" cy="107" r="3" fill="var(--accent)"/>
+          </g>
+          <!-- strategist side: ascending bars -->
+          <g stroke="var(--accent-2)" stroke-width="2.5">
+            <line x1="178" y1="214" x2="178" y2="180" />
+            <line x1="205" y1="214" x2="205" y2="150" />
+            <line x1="232" y1="214" x2="232" y2="110" />
+            <line x1="259" y1="214" x2="259" y2="78" />
+            <path d="M178 180 L205 150 L232 110 L259 78" stroke-dasharray="1 0"/>
+            <path d="M249 78 H259 V88" />
+          </g>
+          <!-- central hinge -->
+          <circle cx="140" cy="140" r="16" fill="var(--bg)" stroke="var(--text)" stroke-width="2"/>
+          <path d="M133 140h14M140 133v14" stroke="var(--text)" stroke-width="2"/>
+        </svg>
+      </div>
+
+      <div class="about-copy">
+        <p class="eyebrow swap-text" data-engineer="cat about.md" data-strategist="Executive Summary">cat about.md</p>
+        <h2 class="section-title">About Me</h2>
+
+        <p class="reveal">Hello — I'm Shreyas. I started out writing code: four years of Computer Science spent shipping React and Node applications, wiring up CI/CD pipelines, and chasing rating points on LeetCode between assignments. Somewhere in that process I got more interested in the <em>why</em> behind a build — the business problem a product was actually solving — than the stack it was built on.</p>
+
+        <p class="reveal">That curiosity is what took me from Silicon University into an MBA in Business Management at XIM University, Bhubaneswar. I'm drawn to consulting, operations and product management — roles where structured, data-driven thinking meets real execution. Taking products from a blank repository to production taught me to read systems, find the inefficiency, and design around it; business school is teaching me to do the same thing at the scale of a company instead of a codebase.</p>
+
+        <p class="reveal">I like living at the intersection of the two: technical enough to know how something is built, business-minded enough to know why it should be.</p>
+
+        <ul class="fact-strip reveal">
+          <li><span class="fact-label">Based in</span>Bhubaneswar, Odisha</li>
+          <li><span class="fact-label">Speaks</span>Odia · English · Hindi · Spanish</li>
+          <li><span class="fact-label">Aiming for</span>Consulting · Operations · Product Management</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ BACKGROUND / JOURNEY ============ -->
+  <section class="section journey" id="journey">
+    <div class="section-inner">
+      <p class="eyebrow swap-text" data-engineer="git log --oneline" data-strategist="The Journey So Far">git log --oneline</p>
+      <h2 class="section-title">Background</h2>
+      <p class="section-sub">From a Kendriya Vidyalaya classroom in Bhubaneswar to a business school case room — the long route, in order.</p>
+
+      <div class="timeline" id="timeline">
+        <div class="timeline-rail" aria-hidden="true"><span class="timeline-progress" id="timelineProgress"></span></div>
+        <ol class="timeline-list">
+
+          <li class="timeline-item reveal">
+            <span class="timeline-node" aria-hidden="true"></span>
+            <div class="timeline-card">
+              <span class="timeline-year">2018 – 2019</span>
+              <h3>Secondary (Xth)</h3>
+              <p>Kendriya Vidyalaya No. 1, Bhubaneswar — 97% overall</p>
+            </div>
+          </li>
+
+          <li class="timeline-item reveal">
+            <span class="timeline-node" aria-hidden="true"></span>
+            <div class="timeline-card">
+              <span class="timeline-year">2020 – 2021</span>
+              <h3>Senior Secondary (XIIth)</h3>
+              <p>Kendriya Vidyalaya No. 1, Bhubaneswar — 87% overall</p>
+            </div>
+          </li>
+
+          <li class="timeline-item reveal">
+            <span class="timeline-node" aria-hidden="true"></span>
+            <div class="timeline-card">
+              <span class="timeline-year">2021 – 2025</span>
+              <h3>B.Tech, Computer Science</h3>
+              <p>Silicon University, Bhubaneswar — CGPA 8.64</p>
+            </div>
+          </li>
+
+          <li class="timeline-item reveal">
+            <span class="timeline-node" aria-hidden="true"></span>
+            <div class="timeline-card">
+              <span class="timeline-year">Jul – Sep 2023</span>
+              <h3>Software Development Intern</h3>
+              <p>PrepLabs — shipped MERN modules end-to-end, cut API response time ~20%</p>
+            </div>
+          </li>
+
+          <li class="timeline-item reveal">
+            <span class="timeline-node" aria-hidden="true"></span>
+            <div class="timeline-card">
+              <span class="timeline-year">Jun – Aug 2024</span>
+              <h3>DevOps Intern</h3>
+              <p>Ingenious Technology — automated CI/CD, cut deployment turnaround ~35%</p>
+            </div>
+          </li>
+
+          <li class="timeline-item reveal">
+            <span class="timeline-node" aria-hidden="true"></span>
+            <div class="timeline-card">
+              <span class="timeline-year">2025 – Present</span>
+              <h3>MBA, Business Management</h3>
+              <p>XIM University, Bhubaneswar — specialising toward consulting, ops &amp; product</p>
+            </div>
+          </li>
+
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SKILLS ============ -->
+  <section class="section skills" id="skills">
+    <div class="section-inner">
+      <p class="eyebrow swap-text" data-engineer="tech_stack.json" data-strategist="Core Competencies">tech_stack.json</p>
+      <h2 class="section-title">Skills</h2>
+      <p class="section-sub">Two stacks, one operating system.</p>
+
+      <div class="skills-grid">
+        <div class="skills-card reveal">
+          <h3>Engineering Stack</h3>
+          <div class="skill-group">
+            <span class="skill-label">Languages</span>
+            <div class="chip-row">
+              <span class="chip">C++</span><span class="chip">Python</span><span class="chip">Java</span><span class="chip">JavaScript</span><span class="chip">TypeScript</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <span class="skill-label">Frontend</span>
+            <div class="chip-row">
+              <span class="chip">React</span><span class="chip">React Native</span><span class="chip">Next.js</span><span class="chip">HTML/CSS</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <span class="skill-label">Backend</span>
+            <div class="chip-row">
+              <span class="chip">Node.js</span><span class="chip">Express.js</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <span class="skill-label">Data</span>
+            <div class="chip-row">
+              <span class="chip">MySQL</span><span class="chip">PostgreSQL</span><span class="chip">MongoDB</span><span class="chip">Firebase</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <span class="skill-label">Tools</span>
+            <div class="chip-row">
+              <span class="chip">Git</span><span class="chip">GitHub</span><span class="chip">Postman</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="skills-card reveal">
+          <h3>Business Toolkit <span class="tag-building">building @ XIM</span></h3>
+          <div class="skill-group">
+            <span class="skill-label">Strategy &amp; Analysis</span>
+            <div class="chip-row">
+              <span class="chip">Market Analysis</span><span class="chip">SWOT &amp; Porter's Frameworks</span><span class="chip">Case Interviews</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <span class="skill-label">Operations</span>
+            <div class="chip-row">
+              <span class="chip">Process Optimization</span><span class="chip">Operations Fundamentals</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <span class="skill-label">Decision-Making</span>
+            <div class="chip-row">
+              <span class="chip">Data-Driven Decisions</span><span class="chip">Financial Fundamentals</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <span class="skill-label">Collaboration</span>
+            <div class="chip-row">
+              <span class="chip">Stakeholder Management</span><span class="chip">Cross-functional Teamwork</span><span class="chip">Storytelling &amp; Presentation</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="languages-strip reveal">
+        <h3>Languages I Speak</h3>
+        <ul class="lang-bars">
+          <li><span class="lang-name">Odia</span><div class="bar"><div class="bar-fill" data-width="100"></div></div><span class="lang-level">Native</span></li>
+          <li><span class="lang-name">English</span><div class="bar"><div class="bar-fill" data-width="92"></div></div><span class="lang-level">Fluent</span></li>
+          <li><span class="lang-name">Hindi</span><div class="bar"><div class="bar-fill" data-width="92"></div></div><span class="lang-level">Fluent</span></li>
+          <li><span class="lang-name">Spanish</span><div class="bar"><div class="bar-fill" data-width="28"></div></div><span class="lang-level">Beginner</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROJECTS ============ -->
+  <section class="section projects" id="projects">
+    <div class="section-inner">
+      <p class="eyebrow swap-text" data-engineer="~/projects" data-strategist="Selected Case Studies">~/projects</p>
+      <h2 class="section-title">Projects</h2>
+      <p class="section-sub">Three builds, three different problems — a marketplace, a fitness platform, and a messaging app.</p>
+
+      <div class="project-list">
+
+        <article class="project-card reveal">
+          <div class="project-head">
+            <h3>Store2Door</h3>
+            <span class="project-kind">Mobile E-Commerce App</span>
+          </div>
+          <p>A hyperlocal delivery app connecting local mall stores to nearby shoppers, with swift delivery by local couriers — built with a small team.</p>
+          <ul class="project-points">
+            <li>Designed a user-friendly interface with ratings, reviews and efficient search/filter.</li>
+            <li>Combined the convenience of online shopping with support for local businesses.</li>
+          </ul>
+          <div class="chip-row">
+            <span class="chip">JavaScript</span><span class="chip">React Native</span><span class="chip">Firebase</span><span class="chip">Tailwind</span>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-head">
+            <h3>Z-Fit</h3>
+            <span class="project-kind">Fitness Web App</span>
+          </div>
+          <p>A full-stack MERN application in the spirit of Cult.fit, built with a team from the ground up.</p>
+          <ul class="project-points">
+            <li>Implemented user authentication, real-time class booking and personalised fitness plans.</li>
+            <li>Designed a responsive, modern UI with workout tracking and nutrition guidance.</li>
+          </ul>
+          <div class="chip-row">
+            <span class="chip">React</span><span class="chip">Node.js</span><span class="chip">Express.js</span><span class="chip">MongoDB</span><span class="chip">Chakra UI</span>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-head">
+            <h3>VoxHive</h3>
+            <span class="project-kind">Realtime Chat App</span>
+          </div>
+          <p>A real-time messaging platform built solo, end to end.</p>
+          <ul class="project-points">
+            <li>Instant communication via Socket.IO, secure auth, and private/group channels.</li>
+            <li>Shipped status indicators, emoji support and live message editing across a responsive UI.</li>
+          </ul>
+          <div class="chip-row">
+            <span class="chip">TypeScript</span><span class="chip">Next.js</span><span class="chip">PostgreSQL</span><span class="chip">Socket.IO</span><span class="chip">shadcn/ui</span>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ EXPERIENCE ============ -->
+  <section class="section experience" id="experience">
+    <div class="section-inner">
+      <p class="eyebrow swap-text" data-engineer="work_history.log" data-strategist="Track Record">work_history.log</p>
+      <h2 class="section-title">Experience</h2>
+
+      <div class="exp-grid">
+        <div class="exp-card reveal">
+          <div class="exp-top">
+            <h3>DevOps Intern</h3>
+            <span class="exp-date">Jun – Aug 2024</span>
+          </div>
+          <span class="exp-org">Ingenious Technology, Bhubaneswar</span>
+          <ul>
+            <li>Automated CI/CD pipelines, cutting build and deployment turnaround by ~35%.</li>
+            <li>Used containerization to standardise application environments.</li>
+            <li>Supported production deployments and basic monitoring across multiple services.</li>
+          </ul>
+        </div>
+
+        <div class="exp-card reveal">
+          <div class="exp-top">
+            <h3>Software Development Intern</h3>
+            <span class="exp-date">Jul – Sep 2023</span>
+          </div>
+          <span class="exp-org">PrepLabs, Bhubaneswar</span>
+          <ul>
+            <li>Designed and built 2+ web modules end-to-end for scalable MERN applications.</li>
+            <li>Collaborated in a small team to design user-centric interfaces.</li>
+            <li>Optimized APIs and database queries, reducing average response time by ~20%.</li>
+          </ul>
+        </div>
+      </div>
+
+      <h3 class="sub-title reveal">Leadership &amp; Activities</h3>
+      <ul class="leadership-list reveal">
+        <li><strong>Campus Life Coordination Committee</strong> — Volunteer, planning and managing campus activities</li>
+        <li><strong>University Hackathons &amp; Ideathons</strong> — Led a team across multiple events, winning 2 competitions</li>
+        <li><strong>Student Mentor</strong> — Mentored junior students on academics and projects</li>
+      </ul>
+
+      <div class="stats-strip reveal" id="statsStrip">
+        <div class="stat">
+          <span class="stat-num" data-target="8.64" data-decimals="2">0</span>
+          <span class="stat-label">CGPA</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num" data-target="1883" data-decimals="0">0</span>
+          <span class="stat-label">LeetCode · Knight Badge</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num" data-target="1632" data-decimals="0">0</span>
+          <span class="stat-label">CodeChef · 3★</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num" data-target="1830" data-decimals="0">0</span>
+          <span class="stat-label">GeeksforGeeks · 4★</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num" data-target="2" data-decimals="0">0</span>
+          <span class="stat-label">Hackathons Won</span>
+        </div>
+      </div>
+      <p class="stats-foot">600+ problems solved on LeetCode · 1000+ on CodeChef · 100+ on GeeksforGeeks</p>
+    </div>
+  </section>
+
+  <!-- ============ INTERESTS ============ -->
+  <section class="section interests" id="interests">
+    <div class="section-inner">
+      <p class="eyebrow swap-text" data-engineer="// off the clock" data-strategist="Beyond the Boardroom">// off the clock</p>
+      <h2 class="section-title">Hobbies &amp; Interests</h2>
+      <p class="section-sub">What I'm reading, running, playing and practising when I'm not in a lecture hall or a code editor.</p>
+
+      <div class="interest-grid">
+
+        <div class="interest-card reveal">
+          <svg class="interest-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="24" cy="24" r="18"/><ellipse cx="24" cy="24" rx="18" ry="7.5"/><path d="M6 24h36M24 6v36"/></svg>
+          <h3>Geopolitics &amp; Global Affairs</h3>
+          <p>Reading and analysing world politics and international relations — the original large, messy system.</p>
+        </div>
+
+        <div class="interest-card reveal">
+          <svg class="interest-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="18" cy="9" r="3.4"/><path d="M22 16l-7 4 2 8-6 10M15 20l-6 3M19 28h9l5 10"/></svg>
+          <h3>Running &amp; Endurance Training</h3>
+          <p>Long, steady distances — a good place to think through whatever the day didn't resolve.</p>
+        </div>
+
+        <div class="interest-card reveal">
+          <svg class="interest-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="24" cy="24" r="13"/><path d="M24 14.5l5.5 4-2 6.5h-7l-2-6.5zM24 14.5V11M16 22l-3.5-1M32 22l3.5-1M19 30.5l-2.5 2.7M29 30.5l2.5 2.7"/></svg>
+          <h3>Football</h3>
+          <p>Playing on weekends, and breaking down match tactics the rest of the week.</p>
+        </div>
+
+        <div class="interest-card reveal">
+          <svg class="interest-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="15" cy="34" r="5.5"/><path d="M19 32 35 6M35 6l4 2-4 5-4-2zM27 19l4 2"/></svg>
+          <h3>Guitar &amp; Music</h3>
+          <p>Learning guitar and exploring music as a quieter form of creative expression.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="section contact" id="contact">
+    <div class="section-inner">
+      <p class="eyebrow swap-text" data-engineer="ping shreyas" data-strategist="Let's Connect">ping shreyas</p>
+      <h2 class="section-title">Let's Talk — Code or Strategy</h2>
+      <p class="section-sub">Open to conversations on consulting, operations, product management, or just a good system worth fixing.</p>
+
+      <div class="contact-grid">
+        <a class="contact-card contact-card--primary reveal" href="mailto:shreyas.swain07@gmail.com">
+          <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M4 7l8 6 8-6"/></svg>
+          <span>shreyas.swain07@gmail.com</span>
+        </a>
+        <a class="contact-card reveal" href="tel:+918984300491">
+          <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 4h4l2 5-2.5 2.5a14 14 0 006 6L17 15l5 2v4a2 2 0 01-2 2C10.5 23 1 13.5 1 4a2 2 0 012-2z"/></svg>
+          <span>+91 89843 00491</span>
+        </a>
+        <div class="contact-card reveal">
+          <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s7-5.5 7-11a7 7 0 10-14 0c0 5.5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+          <span>Bhubaneswar, Odisha</span>
+        </div>
+      </div>
+
+      <div class="social-row reveal">
+        <a href="https://linkedin.com/in/shreyasswain" target="_blank" rel="noopener">LinkedIn</a>
+        <span class="social-divider" aria-hidden="true">/</span>
+        <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+        <span class="social-divider" aria-hidden="true">/</span>
+        <a href="https://leetcode.com/" target="_blank" rel="noopener">LeetCode</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <p>Designed &amp; built by Shreyas Swain — engineer in the morning, strategist in the case room.</p>
+  <a href="#top" class="back-to-top">Back to top ↑</a>
+</footer>
+
+<script src="script.js" defer></script>
+</body>
+</html>
